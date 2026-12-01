@@ -10,6 +10,21 @@ const _: () = assert!(
     "NUM_SIZE_CLASSES must be less than 256"
 );
 
+const _: () = {
+    assert!(
+        MIN_SIZE.is_power_of_two(),
+        "size classes must be powers of two"
+    );
+    let mut i = 1;
+    while i < NUM_SIZE_CLASSES {
+        assert!(
+            SIZE_CLASSES[i] == SIZE_CLASSES[i - 1] * 2,
+            "size classes must be consecutive powers of two"
+        );
+        i += 1;
+    }
+};
+
 pub fn size_class_index(size: u32) -> Option<usize> {
     if size > MAX_SIZE {
         return None;
