@@ -1,6 +1,6 @@
 # rts-alloc
 
-[![Rust CI](https://github.com/apfitzge/rts-alloc/actions/workflows/ci.yml/badge.svg)](https://github.com/apfitzge/rts-alloc/actions/workflows/ci.yml)
+[![Rust CI](https://github.com/anza-xyz/rts-alloc/actions/workflows/ci.yml/badge.svg)](https://github.com/anza-xyz/rts-alloc/actions/workflows/ci.yml)
 
 `rts-alloc` provides an shared memory `Allocator` for use in sharing
 allocations between processes.
